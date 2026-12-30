@@ -42,7 +42,7 @@ images at or below 1.8 MB through unchanged and locally compresses larger images
 before Pages CMS receives the file. Installation steps are in that folder's
 `README.md`.
 
-如果希望直接使用 Pages CMS 原来的上传按键，请安装
-`tools/pagescms-auto-compress/` 中的本地浏览器扩展。小于或等于 1.8 MB 的
-图片会直接上传；更大的图片会先在浏览器本地自动压缩。安装方法见该目录中的
-`README.md`。
+在 Pages CMS 中使用照片字段的「Upload」按钮前，请在 Chrome 或 Edge 安装
+`tools/pagescms-auto-compress/` 的本地扩展。小于或等于 1.8 MB 的图片会直接上传。
+较大的 JPG、PNG 和 WebP 会用与独立工具相同的逻辑在浏览器内处理，再交给 Pages CMS。
+已安装旧版时，在扩展管理页点「重新加载」，再刷新 Pages CMS。详见该目录中的 `README.md`。
