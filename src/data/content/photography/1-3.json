@@ -1,12 +1,12 @@
 {
   "id": "1",
   "order": 1,
-  "image": "/images/photos/247eb0a2cb6ac52e18f4fea067b5ac1.png",
-  "alt": "Dumbo, New York · 2026.10, Kodak Portra 800",
-  "captionEn": "Dumbo, New York · 2026.10, Kodak Portra 800",
-  "captionZh": "Dumbo, 纽约 · 2026年10月，Kodak Portra 800",
+  "image": "/images/photos/7ed5ad01fc4090e3c0ab070d62b3a76.png",
+  "alt": "Dumbo, New York · 2026.10, Kodak ColorPlus 200",
+  "captionEn": "Dumbo, New York · 2026.10, Kodak ColorPlus 200",
+  "captionZh": "Dumbo, 纽约 · 2026年10月，Kodak ColorPlus 200",
   "medium": "film",
-  "filmStock": "Kodak Portra 800",
-  "topic": "street",
+  "newFilmStock": "Kodak ColorPlus 200",
+  "topic": "portrait",
   "published": true
 }
