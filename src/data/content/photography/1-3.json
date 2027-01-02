@@ -6,7 +6,7 @@
   "captionEn": "Dumbo, New York · 2026.10, Kodak ColorPlus 200",
   "captionZh": "Dumbo, 纽约 · 2026年10月，Kodak ColorPlus 200",
   "medium": "film",
-  "newFilmStock": "Kodak ColorPlus 200",
   "topic": "portrait",
-  "published": true
+  "published": true,
+  "filmStock": "Kodak ColorPlus 200"
 }

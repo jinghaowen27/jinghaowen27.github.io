@@ -134,6 +134,7 @@ content:
             - { name: "Fujifilm 400", label: "Fujifilm 400" }
             - { name: "Fujifilm Provia", label: "Fujifilm Provia" }
             - { name: "Kodak", label: "Kodak" }
+            - { name: "Kodak ColorPlus 200", label: "Kodak ColorPlus 200" }
             - { name: "Kodak Gold 200", label: "Kodak Gold 200" }
             - { name: "Kodak Gold 400", label: "Kodak Gold 400" }
             - { name: "Kodak Portra 800", label: "Kodak Portra 800" }
