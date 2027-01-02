@@ -136,6 +136,7 @@ content:
             - { name: "Kodak", label: "Kodak" }
             - { name: "Kodak Gold 200", label: "Kodak Gold 200" }
             - { name: "Kodak Gold 400", label: "Kodak Gold 400" }
+            - { name: "Kodak Portra 800", label: "Kodak Portra 800" }
             - { name: "Kodak UltraMax 400", label: "Kodak UltraMax 400" }
             # FILM_STOCK_OPTIONS_END
       - name: newFilmStock

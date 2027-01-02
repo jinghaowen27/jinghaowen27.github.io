@@ -6,7 +6,7 @@
   "captionEn": "Skyline, Philadelphia · 2026.10",
   "captionZh": "天际线，费城 · 2026年10月",
   "medium": "film",
-  "newFilmStock": "Kodak Portra 800",
   "topic": "street",
-  "published": true
+  "published": true,
+  "filmStock": "Kodak Portra 800"
 }
