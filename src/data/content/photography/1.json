@@ -2,11 +2,11 @@
   "id": "1",
   "order": 3,
   "image": "/images/photos/39fb638abf95ce1b85e00253ffdc66b.png",
-  "alt": "Downtown, Philadelphia · 2026.10",
-  "captionEn": "Skyline, Philadelphia · 2026.10",
-  "captionZh": "天际线，费城 · 2026年10月",
+  "alt": "Downtown, Philadelphia · 2026.10, Kodak Portra 800",
+  "captionEn": "Skyline, Philadelphia · 2026.10, Kodak Portra 800",
+  "captionZh": "天际线，费城 · 2026年10月，Kodak Portra 800",
   "medium": "film",
+  "filmStock": "Kodak Portra 800",
   "topic": "street",
-  "published": true,
-  "filmStock": "Kodak Portra 800"
+  "published": true
 }
